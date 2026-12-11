@@ -1,0 +1,6 @@
+Scenario,PD_Multiplier,Recovery_Change,Benchmark_Rate
+Base Case,1.0,0.0,0.03
+Mild Recession,1.5,-0.05,0.025
+Severe Recession,3.0,-0.15,0.015
+Interest Rate Shock,1.5,-0.05,0.06
+Extreme Credit Crisis,6.0,-0.25,0.01

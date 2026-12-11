@@ -1,0 +1,13 @@
+Validation_Check,Status
+Correct loan count,PASS
+No missing values,PASS
+Unique loan IDs,PASS
+No duplicate rows,PASS
+Positive loan exposures,PASS
+Valid credit ratings,PASS
+Valid default probabilities,PASS
+Valid recovery rates,PASS
+Valid loss given default,PASS
+Correct expected loss calculations,PASS
+Portfolio equals EUR 100 million,PASS
+Synthetic data correctly labelled,PASS
